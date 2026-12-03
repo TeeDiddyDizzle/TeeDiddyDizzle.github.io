@@ -1,49 +1,274 @@
 <!DOCTYPE html>
-    <head>
-        <meta charset="utf-8">
-        <meta http-equiv="X-UA-Compatible" content="IE=edge">
-        <title>Dat Nguyen - Portfolio</title>
-        <meta name="description" content="Dat Nguyen - Portfolio">
-        <meta name="viewport" content="width=device-width, initial-scale=1">
-        <link rel="stylesheet" href="index.css">
-        <link rel="stylesheet" href="normalize.css">
-        <link rel="stylesheet" href="https://use.typekit.net/mum2ggn.css">
-    
-        <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
-        <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
-        <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
-        <link rel="manifest" href="/site.webmanifest">
-        <link rel="mask-icon" href="/safari-pinned-tab.svg" color="#5bbad5">
-        <meta name="msapplication-TileColor" content="#da532c">
-        <meta name="theme-color" content="#ffffff">
-        <script src="https://kit.fontawesome.com/607c013e62.js" crossorigin="anonymous"></script>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dat Nguyen · Software Developer</title>
+  <meta name="description" content="Dat Nguyen, software developer in Albuquerque, NM. .NET web and mobile apps by day, Python and AI automation tools on the side.">
+  <meta property="og:title" content="Dat Nguyen · Software Developer">
+  <meta property="og:description" content=".NET web and mobile apps by day, Python and AI automation tools on the side.">
+  <meta property="og:type" content="website">
+  <meta name="color-scheme" content="dark light">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script>
+    try {
+      var saved = localStorage.getItem("theme");
+      if (saved) document.documentElement.dataset.theme = saved;
+    } catch (e) {}
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
 
-    </head>
-    <body>
-        <h1 class="name unselectable" >
-            <a class="home" href="/index.html">DAT NGUYEN</a>
-            <div class="socials">
-                <a class="social-link" target="_blank" href="https://www.linkedin.com/in/dat1nguyen1/"><i class="fab fa-linkedin"></i></a> 
-                <a class="social-link" target="_blank" href="https://github.com/TeeDiddyDizzle"><i class="fab fa-github-square"></i></a>
-                <a class="social-link" target="_blank" href="mailto:dat1nguyen1@gmail.com"><i class="fas fa-envelope-square"></i></a>
-            </div>
-        </h1>
-        <p class="unselectable">PORTFOLIO <a style="margin-left: 50px;" class="link" href='resume.html'>RESUME</a></p>
+  <header class="topbar">
+    <nav class="nav container" aria-label="Main">
+      <a class="brand" href="#top" aria-label="Dat Nguyen, home">
+        <span class="brand-mark" aria-hidden="true">DN</span>
+        <span class="brand-name">Dat Nguyen</span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <button class="theme-toggle" type="button" aria-label="Switch color theme">
+        <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+        <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+      </button>
+    </nav>
+  </header>
 
-        <div class="portfolio">
-            <a class="tile t1 unselectable" href="javascript:delay('/MusicSwipe/MusicSwipe.html')"><p>MUSIC SWIPE</p></a>
-            <a class="tile t6 unselectable" href="javascript:delay('/ShrineHouse/ShrineHouse.html')"><p>SHRINE HOUSE</p></a>
-            <a class="tile t2 unselectable" href="javascript:delay('/Ayli/Ayli.html')"><p>AYLI</p></a>
-            <a class="tile t3 unselectable" href="javascript:delay('/Open Inventory/OpenInventory.html')"><p>OPEN INVENTORY</p></a>
-            <a class="tile t4 unselectable" href="javascript:delay('/Sprite Game/sprites.html')"><p>ROBOT VS ZOMBIE</p></a>
-            <a class="tile t5 unselectable" href="javascript:delay('/TuffyPub/tuffy.html')"><p>TUFFYPUB</p></a>
+  <main id="main">
+    <section class="hero container" id="top">
+      <div class="hero-copy">
+      <p class="eyebrow"><span class="dot" aria-hidden="true"></span>Software Developer · Albuquerque, NM</p>
+      <h1>I build .NET apps by day and AI-powered tools after hours.</h1>
+      <p class="lead">
+        About three years of shipping Blazor web apps, .NET MAUI apps and SQL Server backends.
+        On the side I build automation tools in Python that clip video, publish content and run a small online store with AI doing most of the work.
+      </p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#projects">See my projects</a>
+        <a class="btn btn-ghost" href="https://github.com/TeeDiddyDizzle" target="_blank" rel="noopener">GitHub</a>
+      </div>
+      <ul class="hero-stats" aria-label="Highlights">
+        <li><strong>3 yrs</strong><span>professional development</span></li>
+        <li><strong>.NET + Python</strong><span>main languages</span></li>
+        <li><strong>5</strong><span>side projects featured</span></li>
+      </ul>
+      </div>
+      <figure class="terminal" aria-label="Example: ClipForge turning a video link into clips">
+        <div class="terminal-bar" aria-hidden="true"><span></span><span></span><span></span><em>clipforge</em></div>
+        <pre><code><span class="t-prompt">$</span> clipforge import <span class="t-str">"youtube.com/watch?v=…"</span>
+<span class="t-dim">→ downloading audio with yt-dlp</span>
+<span class="t-dim">→ transcribing on GPU (WhisperX)</span>
+<span class="t-dim">→ scoring moments: chat, audio, transcript</span>
+<span class="t-ok">✓</span> 8 clips rendered at 9:16
+<span class="t-ok">✓</span> sent to the review queue
+
+<span class="t-prompt">$</span> <span class="t-cursor" aria-hidden="true"></span></code></pre>
+      </figure>
+    </section>
+
+    <section class="section container" id="about" aria-labelledby="about-title">
+      <div class="section-head">
+        <p class="kicker">About</p>
+        <h2 id="about-title">About me</h2>
+      </div>
+      <div class="about-grid">
+        <div class="about-text">
+          <p>
+            I'm a Software Developer 2 at a U.S. national laboratory, working hybrid on an Agile team.
+            Most of my day is front-end work in C# and Blazor, backed by APIs and SQL Server, with Azure DevOps for boards and Git.
+          </p>
+          <p>
+            I also build .NET MAUI Blazor Hybrid apps for Windows and Android, including apps for handheld scanners that sync their data
+            with a companion web app, so offline-first sync and clean data handoffs are things I think about a lot.
+          </p>
+          <p>
+            Outside work I like building things that run themselves: tools where AI agents do the repetitive work and I keep the final say.
+            I care about code that's readable, organized and easy for the next person to pick up.
+          </p>
         </div>
-        
-        
-        <script type="text/javascript" async defer>
-        function delay (URL) {
-            setTimeout( function() { window.location = URL }, 0 );
-        }
-        </script>
-    </body>
+        <aside class="card about-card" aria-label="At a glance">
+          <h3>At a glance</h3>
+          <dl>
+            <div><dt>Role</dt><dd>Software Developer 2</dd></div>
+            <div><dt>Focus</dt><dd>Blazor front ends, APIs, SQL</dd></div>
+            <div><dt>Also</dt><dd>.NET MAUI, Python, AI agents</dd></div>
+            <div><dt>Way of working</dt><dd>Agile, controller → service → repository</dd></div>
+            <div><dt>Based in</dt><dd>Albuquerque, New Mexico</dd></div>
+          </dl>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section container" id="skills" aria-labelledby="skills-title">
+      <div class="section-head">
+        <p class="kicker">Skills</p>
+        <h2 id="skills-title">What I work with</h2>
+      </div>
+      <div class="skills-grid">
+        <div class="card skill-card">
+          <h3>Languages</h3>
+          <ul class="chips">
+            <li>C#</li><li>Python</li><li>JavaScript</li><li>TypeScript</li><li>SQL</li><li>HTML/CSS</li>
+          </ul>
+        </div>
+        <div class="card skill-card">
+          <h3>Frameworks</h3>
+          <ul class="chips">
+            <li>Blazor</li><li>.NET MAUI</li><li>ASP.NET Core</li><li>EF Core</li><li>FastAPI</li><li>React</li><li>Angular</li><li>Node.js</li>
+          </ul>
+        </div>
+        <div class="card skill-card">
+          <h3>Data</h3>
+          <ul class="chips">
+            <li>SQL Server</li><li>SQLite</li><li>PostgreSQL</li><li>SQLAlchemy + Alembic</li>
+          </ul>
+        </div>
+        <div class="card skill-card">
+          <h3>AI and automation</h3>
+          <ul class="chips">
+            <li>Claude API</li><li>MCP servers</li><li>Agent workflows</li><li>WhisperX</li><li>Local LLMs</li><li>AI image and video</li>
+          </ul>
+        </div>
+        <div class="card skill-card">
+          <h3>Tools</h3>
+          <ul class="chips">
+            <li>Azure DevOps</li><li>Git</li><li>Visual Studio</li><li>VS Code</li><li>FFmpeg</li><li>pytest</li>
+          </ul>
+        </div>
+        <div class="card skill-card">
+          <h3>E-commerce</h3>
+          <ul class="chips">
+            <li>Shopify</li><li>Liquid</li><li>DSers</li><li>Meta and TikTok ads</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section container" id="projects" aria-labelledby="projects-title">
+      <div class="section-head">
+        <p class="kicker">Projects</p>
+        <h2 id="projects-title">Side projects</h2>
+        <p class="section-sub">Things I've designed and built on my own time. The code for these lives in private repos, so here's what each one does and how it's built.</p>
+      </div>
+
+      <div class="projects">
+        <article class="card project" style="--accent: var(--blue)">
+          <header class="project-head">
+            <h3>ClipForge</h3>
+            <span class="status status-live">In use</span>
+          </header>
+          <p class="project-tag">Turns livestreams and YouTube videos into ready-to-post vertical clips.</p>
+          <ul class="project-points">
+            <li>Captures any YouTube video or VOD with yt-dlp, and watches live streams with Streamlink.</li>
+            <li>Transcribes on the GPU with WhisperX, then ranks moments from chat spikes, audio peaks and an LLM pass over the transcript.</li>
+            <li>Renders 9:16 clips with FFmpeg: facecam layouts, burned-in captions and loudness normalization.</li>
+            <li>Swipe-to-review queue, then scheduled posting to social accounts through the Zernio API.</li>
+            <li>Ships its own MCP server so AI agents can queue videos and check status.</li>
+          </ul>
+          <ul class="chips chips-sm" aria-label="Tech used">
+            <li>Python</li><li>FastAPI</li><li>HTMX</li><li>SQLAlchemy</li><li>SQLite</li><li>FFmpeg</li><li>WhisperX</li><li>MCP</li>
+          </ul>
+        </article>
+
+        <article class="card project" style="--accent: var(--aqua)">
+          <header class="project-head">
+            <h3>BubbleForge</h3>
+            <span class="status status-live">Live</span>
+          </header>
+          <p class="project-tag">A content studio that makes, reviews and schedules short-form posts for TikTok.</p>
+          <ul class="project-points">
+            <li>Turns AI-generated images and videos into captioned posts with TikTok-style caption boxes and mixed audio.</li>
+            <li>Review, approve and queue flow with per-account spacing, quiet hours and randomized post times.</li>
+            <li>Multi-user profiles, each with its own publishing keys, so two people can run separate accounts.</li>
+            <li>Mobile-first React dashboard, MCP server for agents, and 100+ automated tests.</li>
+          </ul>
+          <ul class="chips chips-sm" aria-label="Tech used">
+            <li>Python</li><li>FastAPI</li><li>React</li><li>TypeScript</li><li>SQLite</li><li>FFmpeg</li><li>Zernio API</li><li>MCP</li>
+          </ul>
+        </article>
+
+        <article class="card project" style="--accent: var(--green)">
+          <header class="project-head">
+            <h3>Lunergo</h3>
+            <span class="status status-early">Early stage</span>
+          </header>
+          <p class="project-tag">A Shopify dropshipping store for ergonomic comfort products, starting with a gel seat cushion.</p>
+          <ul class="project-points">
+            <li>Picked the niche with ad-intelligence research across ergonomic and orthopedic sub-niches, filtering for healthy margins.</li>
+            <li>Gathered real customer language from sitting-pain forums to shape product copy and ad angles.</li>
+            <li>Built the brand (name, logo, palette, typography) and custom Shopify Liquid sections for the storefront.</li>
+            <li>Set up supplier fulfillment with DSers and an AI pipeline for UGC-style video ads aimed at TikTok and Meta.</li>
+            <li>Designed an agent-run workflow: research, listing, ads and daily review, with my approval at each money step.</li>
+          </ul>
+          <ul class="chips chips-sm" aria-label="Tech used">
+            <li>Shopify</li><li>Liquid</li><li>DSers</li><li>Claude</li><li>Higgsfield</li><li>Meta and TikTok ads</li>
+          </ul>
+        </article>
+
+        <article class="card project" style="--accent: var(--violet)">
+          <header class="project-head">
+            <h3>KaizenBuddy</h3>
+            <span class="status status-wip">In development</span>
+          </header>
+          <p class="project-tag">A habit and goal tracker built around small daily improvements.</p>
+          <ul class="project-points">
+            <li>Goals, daily progress logs with effort and satisfaction ratings, streaks and achievements.</li>
+            <li>Cross-platform .NET MAUI Blazor Hybrid app with a shared Razor component library.</li>
+            <li>Starting on SQLite, with a planned move to PostgreSQL on Supabase through EF Core.</li>
+          </ul>
+          <ul class="chips chips-sm" aria-label="Tech used">
+            <li>C#</li><li>.NET MAUI</li><li>Blazor Hybrid</li><li>EF Core</li><li>SQLite</li><li>Supabase</li>
+          </ul>
+        </article>
+
+        <article class="card project" style="--accent: var(--amber)">
+          <header class="project-head">
+            <h3>Shared AI memory</h3>
+            <span class="status status-live">Daily use</span>
+          </header>
+          <p class="project-tag">One memory and workspace shared by every AI assistant I use.</p>
+          <ul class="project-points">
+            <li>Honcho holds long-term memory that Claude, Codex and OpenCode all read and write.</li>
+            <li>An Obsidian vault synced through Google Drive holds project notes, plans and logs for me to review.</li>
+            <li>Custom agent skills and MCP servers connect the assistants to my own apps.</li>
+            <li>A local LLM setup with OpenCode for offline work on my laptop.</li>
+          </ul>
+          <ul class="chips chips-sm" aria-label="Tech used">
+            <li>Honcho</li><li>Obsidian</li><li>MCP</li><li>Claude Code</li><li>OpenCode</li><li>Local LLMs</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section class="section container" id="contact" aria-labelledby="contact-title">
+      <div class="card contact-card">
+        <p class="kicker">Contact</p>
+        <h2 id="contact-title">Let's talk</h2>
+        <p>Want to chat about a project or see more of my work? Find me on GitHub.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="https://github.com/TeeDiddyDizzle" target="_blank" rel="noopener">
+            <svg class="btn-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .5a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2c-3.3.7-4-1.6-4-1.6-.6-1.4-1.4-1.8-1.4-1.8-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.7-1.6-2.7-.3-5.5-1.3-5.5-5.9 0-1.3.5-2.4 1.2-3.2-.1-.3-.5-1.5.1-3.2 0 0 1-.3 3.3 1.2a11.5 11.5 0 0 1 6 0C17.3 4.6 18.3 5 18.3 5c.7 1.7.2 2.9.1 3.2.8.8 1.2 1.9 1.2 3.2 0 4.6-2.8 5.6-5.5 5.9.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A12 12 0 0 0 12 .5z"/></svg>
+            github.com/TeeDiddyDizzle
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer container">
+    <p>© <span id="year">2026</span> Dat Nguyen</p>
+    <a href="#top">Back to top ↑</a>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
 </html>
